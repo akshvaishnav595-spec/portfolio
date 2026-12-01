@@ -10,7 +10,7 @@ export const site = {
   upwork: "", // TODO: add once your Upwork profile is live
   linkedin: "", // TODO
   github: "https://github.com/akshvaishnav595-spec", // TODO: e.g. https://github.com/yourname
-  siteUrl: "https://example.vercel.app", // TODO: your Vercel URL after deploy
+  siteUrl: "https://akshvaishnav.vercel.app", // TODO: your Vercel URL after deploy
 };
 
 export const whatsappLink = (text: string) =>
