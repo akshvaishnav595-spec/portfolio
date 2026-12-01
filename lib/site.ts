@@ -6,11 +6,10 @@ export const site = {
   location: "India · working with clients worldwide",
   email: "akshvaishnav595@gmail.com", // TODO: your business email
   whatsapp: "919904890905", // TODO: country code + number, digits only
-  fiverr:
-    "https://www.fiverr.com/aksh_vaishnav/buying?source=avatar_menu_profile", // TODO: your Fiverr profile URL
+  fiverr: "https://www.fiverr.com/users/aksh_vaishnav/", // TODO: your Fiverr profile URL
   upwork: "", // TODO: add once your Upwork profile is live
   linkedin: "", // TODO
-  github: "", // TODO: e.g. https://github.com/yourname
+  github: "https://github.com/akshvaishnav595-spec", // TODO: e.g. https://github.com/yourname
   siteUrl: "https://example.vercel.app", // TODO: your Vercel URL after deploy
 };
 
